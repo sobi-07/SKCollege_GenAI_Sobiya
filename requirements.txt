@@ -10,3 +10,4 @@ faiss-cpu
 python-dotenv
 fpdf2
 pypdf
+langchain-groq
